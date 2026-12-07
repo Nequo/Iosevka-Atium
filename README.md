@@ -13,9 +13,16 @@ docker build -t=fontcc .
 
 Back in this repo, this will use private-build-plans.toml to build the ttf variants:
 ```
-docker run -it --rm -v $PWD:/work fontcc ttf::IosevkaAtium
+docker run -it --rm -v $PWD:/work fontcc ttf::IosevkaAtium --jCmd=4
 ```
 
-## Screenshot
+Each build job can use over 1 GB of RAM at peak; `--jCmd` caps how many run in parallel so the Docker VM doesn't run out of memory.
 
-<img width="220" alt="image" src="https://github.com/user-attachments/assets/89cc01e0-c66d-475f-b3ce-5fcf35fb808b" />
+## Specimen
+
+![Iosevka Atium specimen](images/specimen.png)
+
+After a build, regenerate it from the fonts in `dist/` with [pixi](https://pixi.sh):
+```
+pixi run specimen
+```

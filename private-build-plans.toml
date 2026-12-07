@@ -1,6 +1,6 @@
 [buildPlans.IosevkaAtium]
 family = "Iosevka Atium"
-spacing = "normal"
+spacing = "term"
 serifs = "sans"
 noCvSs = false
 exportGlyphNames = false
@@ -22,49 +22,44 @@ exportGlyphNames = false
     j = "serifless"
     l = "flat-tailed"
     m = "earless-corner-double-arch-short-leg-serifless"
-    n = "tailed-serifless"
+    n = "earless-corner-straight-serifless"
     p = "earless-corner-serifless"
     q = "earless-corner-tailed-serifless"
     r = "earless-corner-serifless"
-    t = "bent-hook-short-neck"
+    t = "flat-hook-short-neck"
     u = "toothless-corner-serifless"
-    v = "curly-serifless"
-    w = "rounded-vertical-sides-serifless"
-    x = "semi-chancery-straight-serifless"
-    y = "cursive-flat-hook-serifless"
-    z = "curly-serifless"
     brace = "curly-flat-boundary"
     ampersand = "closed"
-    at = "threefold"
 
     [buildPlans.IosevkaAtium.variants.italic]
-    zero = "slashed"
     capital-a = "round-top-serifless"
     capital-b = "more-asymmetric-interrupted-serifless"
-    capital-j = "serifless"
     capital-m = "slanted-sides-hanging-serifless"
     capital-n = "asymmetric-serifless"
     capital-p = "open-serifless"
     capital-q = "open-swash"
     capital-r = "standing-open-serifless"
-    capital-w = "rounded-vertical-sides-serifless"
+    capital-v = "curly-serifless"
+    capital-w = "curly-serifless"
     capital-x = "curly-serifless"
     capital-y = "curly-serifless"
     capital-z = "cursive"
     a = "single-storey-earless-rounded-tailed"
     b = "toothless-rounded-serifless"
     d = "toothless-rounded-serifless"
-    f = "flat-hook-diagonal-tailed"
+    f = "flat-hook-tailed"
     g = "double-storey-open"
     h = "tailed-serifless"
-    i = "serifed-diagonal-tailed"
-    j = "diagonal-tailed-serifed"
-    k = "diagonal-tailed-cursive-serifless"
-    l = "serifed-diagonal-tailed"
-    m = "short-leg-serifless"
+    i = "tailed-serifed"
+    j = "serifed"
+    k = "cursive-serifless"
+    l = "tailed-serifed"
+    m = "earless-rounded-double-arch-short-leg-tailed-serifless"
+    n = "earless-rounded-tailed-serifless"
     p = "earless-rounded-serifless"
-    q = "earless-rounded-diagonal-tailed-serifless"
-    t = "diagonal-tailed-short-neck2"
+    q = "earless-rounded-tailed-serifless"
+    r = "earless-rounded-serifless"
+    t = "bent-hook-short-neck2"
     u = "tailed-serifless"
     v = "cursive-serifless"
     w = "cursive-serifless"
@@ -85,6 +80,11 @@ css = 400
 shape = 700
 menu = 700
 css = 700
+
+[buildPlans.IosevkaAtium.widths.SemiCondensed]
+shape = 456
+menu = 4
+css = "semi-condensed"
 
 [buildPlans.IosevkaAtium.widths.Normal]
 shape = 500

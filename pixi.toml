@@ -1,0 +1,14 @@
+[workspace]
+name = "iosevka-atium"
+channels = ["conda-forge"]
+platforms = ["osx-arm64", "linux-64"]
+
+[dependencies]
+python = "3.13.*"
+fribidi = ">=1.0.18,<2"
+
+[tasks]
+specimen = "python scripts/specimen.py"
+
+[pypi-dependencies]
+pillow = ">=12"

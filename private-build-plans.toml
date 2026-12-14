@@ -4,72 +4,62 @@ spacing = "term"
 serifs = "sans"
 noCvSs = false
 exportGlyphNames = false
+buildTextureFeature = true
+
   [buildPlans.IosevkaAtium.ligations]
   inherits = "haskell"
 
   [buildPlans.IosevkaAtium.variants]
-  inherits = "ss14"
+  inherits = "ss17"
 
     [buildPlans.IosevkaAtium.variants.design]
-    zero = "slashed"
-    capital-q = "crossing"
-    a = "single-storey-earless-corner-serifless"
-    b = "toothless-corner-serifless"
-    d = "toothless-corner-serifless"
-    g = "single-storey-flat-hook-earless-corner"
-    h = "straight-serifless"
-    i = "flat-tailed"
-    j = "serifless"
-    l = "flat-tailed"
-    m = "earless-corner-double-arch-short-leg-serifless"
-    n = "earless-corner-straight-serifless"
-    p = "earless-corner-serifless"
-    q = "earless-corner-tailed-serifless"
-    r = "earless-corner-serifless"
-    t = "flat-hook-short-neck"
-    u = "toothless-corner-serifless"
-    brace = "curly-flat-boundary"
+    three = "flat-top-serifless"
+    four = "open-serifless"
+    six = "straight-bar"
+    seven = "straight-serifless-crossbar"
+    nine = "straight-bar"
+    zero = "tall-slashed"
+    capital-b = "standard-serifless"
+    capital-c = "serifless"
+    capital-d = "standard-serifless"
+    capital-e = "serifless"
+    capital-f = "serifless"
+    capital-g = "flat-bottom-serifless-hooked"
+    capital-j = "serifless"
+    capital-k = "curly-serifless"
+    capital-l = "serifless"
+    capital-p = "closed-serifless"
+    capital-r = "straight-serifless"
+    capital-s = "serifless"
+    capital-z = "straight-serifless"
+    a = "single-storey-serifless"
+    f = "flat-hook-serifless"
+    g = "single-storey-serifless"
+    i = "tailed-serifed"
+    j = "serifed"
+    r = "serifless"
+    t = "bent-hook"
+    paren = "normal"
     ampersand = "closed"
+    at = "compact"
+    dollar = "through"
+    percent = "dots"
 
     [buildPlans.IosevkaAtium.variants.italic]
-    capital-a = "round-top-serifless"
-    capital-b = "more-asymmetric-interrupted-serifless"
-    capital-m = "slanted-sides-hanging-serifless"
-    capital-n = "asymmetric-serifless"
-    capital-p = "open-serifless"
-    capital-q = "open-swash"
-    capital-r = "standing-open-serifless"
     capital-v = "curly-serifless"
     capital-w = "curly-serifless"
     capital-x = "curly-serifless"
     capital-y = "curly-serifless"
-    capital-z = "cursive"
-    a = "single-storey-earless-rounded-tailed"
-    b = "toothless-rounded-serifless"
-    d = "toothless-rounded-serifless"
-    f = "flat-hook-tailed"
-    g = "double-storey-open"
-    h = "tailed-serifless"
+    a = "single-storey-tailed"
+    f = "tailed"
+    g = "double-storey"
     i = "tailed-serifed"
-    j = "serifed"
+    j = "narrow-serifed"
     k = "cursive-serifless"
     l = "tailed-serifed"
-    m = "earless-rounded-double-arch-short-leg-tailed-serifless"
-    n = "earless-rounded-tailed-serifless"
-    p = "earless-rounded-serifless"
-    q = "earless-rounded-tailed-serifless"
-    r = "earless-rounded-serifless"
-    t = "bent-hook-short-neck2"
-    u = "tailed-serifless"
-    v = "cursive-serifless"
-    w = "cursive-serifless"
+    q = "tailed-serifless"
+    r = "corner-hooked-top-serifed"
     x = "cursive"
-    z = "cursive"
-
-[buildPlans.IosevkaAtium.weights.ExtraLight]
-shape = 200
-menu = 200
-css = 200
 
 [buildPlans.IosevkaAtium.weights.Regular]
 shape = 400
@@ -81,15 +71,20 @@ shape = 700
 menu = 700
 css = 700
 
-[buildPlans.IosevkaAtium.widths.SemiCondensed]
-shape = 456
-menu = 4
-css = "semi-condensed"
+[buildPlans.IosevkaAtium.weights.ExtraLight]
+shape = 200
+menu = 200
+css = 200
 
 [buildPlans.IosevkaAtium.widths.Normal]
 shape = 500
 menu = 5
 css = "normal"
+
+[buildPlans.IosevkaAtium.widths.SemiCondensed]
+shape = 456
+menu = 4
+css = "semi-condensed"
 
 [buildPlans.IosevkaAtium.slopes.Upright]
 angle = 0

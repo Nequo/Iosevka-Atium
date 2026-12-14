@@ -9,6 +9,7 @@ fribidi = ">=1.0.18,<2"
 
 [tasks]
 specimen = "python scripts/specimen.py"
+compare = "python scripts/compare.py"
 
 [pypi-dependencies]
 pillow = ">=12"

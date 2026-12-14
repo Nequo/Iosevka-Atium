@@ -10,6 +10,7 @@ BG = "#1e1e24"
 FG = "#e8e6e3"
 DIM = "#8a8a99"
 ACCENT = "#d4a35c"
+FEATURES = ["TXTR"]
 
 SIZE = 36
 LINE = int(SIZE * 1.45)
@@ -57,14 +58,14 @@ def main():
             draw.text((x, y), f"{title} {'Italic' if italic else 'Upright'}", fill=ACCENT, font=label)
             f = font(w, italic=italic)
             for j, line in enumerate(SAMPLE):
-                draw.text((x, y + 40 + j * LINE), line, fill=FG, font=f)
+                draw.text((x, y + 40 + j * LINE), line, fill=FG, font=f, features=FEATURES)
         y += section
 
     draw.text((MARGIN, y), "Weights", fill=ACCENT, font=label)
     for j, weight in enumerate(WEIGHTS):
         for i, italic in enumerate((False, True)):
             x = MARGIN + i * (col + GUTTER)
-            draw.text((x, y + 40 + j * LINE), WEIGHT_SAMPLE, fill=FG, font=font("", weight, italic))
+            draw.text((x, y + 40 + j * LINE), WEIGHT_SAMPLE, fill=FG, font=font("", weight, italic), features=FEATURES)
         right = MARGIN + col - draw.textlength(weight, font=label)
         draw.text((right, y + 48 + j * LINE), weight, fill=DIM, font=label)
 
